@@ -1,0 +1,6 @@
+Hallazgos:
+- El endpoint de login confirma que la autenticación se valida de forma sencilla: en caso de credenciales correctas devuelve un token de acceso, mientras que en caso de error devuelve un mensaje específico, lo que resulta útil para validar reglas de negocio.
+Conclusiones:
+- La automatización permite validar respuestas de forma consistente y generar reportes ejecutables.
+- El uso de Cypress para probar APIs resulta una opción efectiva porque permite automatizar la verificación de status, cuerpo de respuesta y mensajes de error, además de generar reportes ejecutables.
+- Este tipo de pruebas aporta valor al proceso de calidad, ya que ayuda a detectar regresiones tempranas y a asegurar que los servicios sigan comportándose correctamente ante cambios futuros.
